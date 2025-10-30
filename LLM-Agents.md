@@ -6,7 +6,7 @@
 ## Poker Agentの仕様
 - 入力
   - ポーカーの状態を記述したjson
-  - https://github.com/gochipon/adk_poker_2025/blob/main/docs/game_state_format.md
+  - https://github.com/gochipon/adk_poker_42/blob/main/docs/game_state_format.md
 - 出力
   - action, amount, reasoningを持つjson
   ```bash
@@ -99,6 +99,6 @@ root_agent = Agent(
 <img width="945" height="753" alt="スクリーンショット 2025-08-25 12 55 43" src="https://github.com/user-attachments/assets/b6ab1e8e-d9de-41b2-a00d-71c4d6b8390f" />
 
 8. ポーカーゲームで確認
-- ポーカー上にAgentとして追加する方法は[wiki](https://github.com/gochipon/adk_porker_2025/wiki/beginner_agent%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAgent%E5%AF%BE%E6%88%A6)を参照してください。
+- ポーカー上にAgentとして追加する方法は[wiki](https://github.com/gochipon/adk_poker_42/wiki/beginner_agent%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAgent%E5%AF%BE%E6%88%A6)を参照してください。
 
 
