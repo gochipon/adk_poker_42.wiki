@@ -499,12 +499,3 @@ def hand_evaluator_tool(
 
 10. ポーカーゲームで確認
 - ポーカー上にAgentとして追加する方法は[wiki](https://github.com/gochipon/adk_porker_2025/wiki/beginner_agent%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAgent%E5%AF%BE%E6%88%A6)を参照してください。
-
-## インターン生の活用事例
-- [team1](https://github.com/gochipon/adk_porker_2025/blob/main/agents/team1_agent/tools/calc_gto.py)
-  - calc_got: ゲーム理論に基づく最適戦略
-- [team2](https://github.com/gochipon/adk_porker_2025/blob/main/agents/team2_agent/pokerkittool.py)
-  - PokerKitTool: [PokerKit](https://github.com/uoftcprg/pokerkit)の呼び出し
-- [team3](https://github.com/gochipon/adk_poker_2025/tree/main/agents/team3_agent)
-  - parse_suit: 自分のカードとコミュニティのカードの抽出
-  - position_check: 自分のポジションの確認
