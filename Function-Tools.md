@@ -498,4 +498,4 @@ def hand_evaluator_tool(
 
 
 10. ポーカーゲームで確認
-- ポーカー上にAgentとして追加する方法は[wiki](https://github.com/gochipon/adk_porker_2025/wiki/beginner_agent%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAgent%E5%AF%BE%E6%88%A6)を参照してください。
+- ポーカー上にAgentとして追加する方法は[wiki](https://github.com/gochipon/adk_poker_42/wiki/beginner_agent%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAgent%E5%AF%BE%E6%88%A6)を参照してください。
