@@ -114,24 +114,4 @@ root_agent = SequentialAgent(
 <img width="1204" height="790" alt="スクリーンショット 2025-08-25 16 43 30" src="https://github.com/user-attachments/assets/e15cc7be-cf88-45ba-ae5c-53f5f8ef665a" />
 
 8. ポーカーゲームで確認
-- ポーカー上にAgentとして追加する方法は[wiki](https://github.com/gochipon/adk_porker_2025/wiki/beginner_agent%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAgent%E5%AF%BE%E6%88%A6)を参照してください。
-
-
-## インターン生の活用事例
-- [team1](https://github.com/gochipon/adk_porker_2025/blob/main/agents/team1_agent/agent.py)
-  - Sequential Agent
-    - analyze_agent
-    - decision_agent
-    - calc_raise_amout
-- [team2](https://github.com/gochipon/adk_porker_2025/blob/main/agents/team2_agent/agent.py)
-  - Sequential Agent
-    - agent1 (状況分析を得意とする慎重なポーカーアナリスト)
-    - agent2（データと相手の弱点を突く、計算高い戦略的アグレッサー）
-    - agent3（両者の意見を統合し、リスクを管理して最終決定を下す監督）
-- [team4](https://github.com/gochipon/adk_porker_2025/blob/main/agents/team4_agent/agent.py)
-  - Sequential Agent
-    - 各フェーズごとに行動を決定するエージェント
-  - ParallelAgent
-    - 相手の分析を行うエージェント
-
-※ [team3](https://github.com/gochipon/adk_porker_2025/blob/main/agents/team3_agent/agent.py)はプロンプトでフローを管理
+- ポーカー上にAgentとして追加する方法は[wiki](https://github.com/gochipon/adk_poker_42/wiki/beginner_agent%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAgent%E5%AF%BE%E6%88%A6)を参照してください。
